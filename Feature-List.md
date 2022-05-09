@@ -13,8 +13,7 @@
 
  * [VIEW] Logged-in-user can see a list of ingredients that exists in the system.
  * [CREATE] Logged-in-user can add ingredients.
- * [UPDATE] Logged-in-user can change the ingredients that they created.
- * [DELETE] Logged-in-user can DELETE(remove) an added ingredient that they created.
+
 
 ## 3. Ingredient List
 
