@@ -5,9 +5,14 @@
  * C : As a new user, I can sign up for an account so that I can utilize the application.
  * U : As a current user, I can update the preferences set upon signing up/logging in for the first time.
 
+<h2> Ingredients </h2>
+
+ * C : As a current user, I can add ingredient that doesn't already exist in the website.
+ * R : As a current user, I can read the ingredients that exist in the website on a separate page.
+
+
 <h2> Ingredient List </h2>
 
-  * C : I can search through a list of ingredients and able to select and add them into "my ingredient list."
   * R : I can read from a list of ingredients that exists in the system.
   * U : I can add/remove ingredients from "my ingredient list."
   * D : I can delete ingredients from "my ingredient list."
